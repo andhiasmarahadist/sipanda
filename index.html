@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <meta name="theme-color" content="#2563EB">
+  <meta name="theme-color" content="#5A76A8">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <title>SIPANDA - Sistem Persuratan &amp; Arsip SMP Negeri 1 Dawan</title>
 
@@ -81,10 +81,6 @@
       background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
       background-size: 22px 22px;
       pointer-events: none;
-    }
-
-    .dot-pattern {
-      /* Pola titik sudah menyatu di dalam .hero-light::after */
     }
 
     .glass-card {
@@ -195,49 +191,34 @@
       <!-- Brand Header dengan Logo Panda Memegang Surat -->
       <div class="text-center mb-6">
         <div class="inline-flex w-20 h-20 rounded-3xl bg-white border border-slate-200/80 shadow-card items-center justify-center mb-4 p-2">
-          <!-- Inline SVG Logo Maskot Panda Memegang Surat -->
           <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Panda SIPANDA">
-            <!-- Telinga -->
             <circle cx="30" cy="30" r="14" fill="#334155"/>
             <circle cx="30" cy="30" r="7" fill="#64748B"/>
             <circle cx="90" cy="30" r="14" fill="#334155"/>
             <circle cx="90" cy="30" r="7" fill="#64748B"/>
-            <!-- Badan -->
             <ellipse cx="60" cy="84" rx="30" ry="24" fill="#F8FAFC" stroke="#334155" stroke-width="3.5"/>
-            <!-- Lengan -->
             <ellipse cx="32" cy="80" rx="11" ry="18" transform="rotate(-18 32 80)" fill="#334155"/>
             <ellipse cx="88" cy="80" rx="11" ry="18" transform="rotate(18 88 80)" fill="#334155"/>
-            <!-- Kepala -->
             <ellipse cx="60" cy="50" rx="32" ry="26" fill="#FFFFFF" stroke="#334155" stroke-width="3.5"/>
-            <!-- Bercak Mata -->
             <ellipse cx="45" cy="48" rx="9" ry="7" transform="rotate(-18 45 48)" fill="#334155"/>
             <ellipse cx="75" cy="48" rx="9" ry="7" transform="rotate(18 75 48)" fill="#334155"/>
-            <!-- Mata -->
             <circle cx="46" cy="47" r="3" fill="#FFFFFF"/>
             <circle cx="74" cy="47" r="3" fill="#FFFFFF"/>
             <circle cx="47" cy="46.5" r="1.2" fill="#0F172A"/>
             <circle cx="73" cy="46.5" r="1.2" fill="#0F172A"/>
-            <!-- Pipi Soft -->
             <ellipse cx="37" cy="56" rx="4.5" ry="2.5" fill="#F1C2C2" opacity="0.8"/>
             <ellipse cx="83" cy="56" rx="4.5" ry="2.5" fill="#F1C2C2" opacity="0.8"/>
-            <!-- Hidung & Senyum -->
             <ellipse cx="60" cy="54" rx="4.5" ry="3" fill="#334155"/>
             <path d="M54 60 Q60 65 66 60" fill="none" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/>
-            <!-- Amplop Surat yang Dipegang -->
             <rect x="36" y="70" width="48" height="32" rx="5" fill="#F1F5FB" stroke="#5A76A8" stroke-width="3"/>
             <path d="M37 72 L60 88 L83 72" fill="none" stroke="#5A76A8" stroke-width="3" stroke-linejoin="round"/>
             <circle cx="60" cy="88" r="4" fill="#D4A373"/>
-            <!-- Tangan Panda memegang pinggir surat -->
             <circle cx="35" cy="85" r="7" fill="#334155"/>
             <circle cx="85" cy="85" r="7" fill="#334155"/>
           </svg>
         </div>
-        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-800 tracking-tight leading-none">
-          SIPANDA
-        </h1>
-        <p class="text-xs sm:text-sm font-medium text-slate-500 mt-1.5">
-          Sistem Persuratan &amp; Arsip • SMP Negeri 1 Dawan
-        </p>
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-800 tracking-tight leading-none">SIPANDA</h1>
+        <p class="text-xs sm:text-sm font-medium text-slate-500 mt-1.5">Sistem Persuratan &amp; Arsip • SMP Negeri 1 Dawan</p>
       </div>
 
       <!-- Centered Frosted Glass Login Card -->
@@ -274,14 +255,13 @@
           </div>
 
           <button type="submit" id="btn-login"
-            class="w-full py-3.5 rounded-2xl bg-brand hover:bg-brand-dark text-white font-bold text-sm shadow-glow flex items-center justify-center gap-2 mt-2">
+            class="w-full py-3.5 rounded-2xl bg-brand hover:bg-brand-dark text-white font-bold text-sm shadow-glow flex items-center justify-center gap-2 mt-2 disabled:opacity-60">
             <span>Masuk</span>
             <i class="fa-solid fa-arrow-right"></i>
           </button>
         </form>
       </div>
 
-      <!-- Footer Minimalis -->
       <div class="text-center mt-6 text-[11px] font-medium text-slate-400">
         Andhi Asmara Hadi @ 2026
       </div>
@@ -335,7 +315,6 @@
 
     <!-- Main Content Area -->
     <div class="flex-1 flex flex-col min-w-0 pb-20 md:pb-6">
-      <!-- Top Header -->
       <header class="sticky top-0 z-20 bg-white/85 backdrop-blur-md border-b border-slate-200/70 px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
         <div class="flex items-center gap-3 min-w-0">
           <div class="md:hidden w-9 h-9 rounded-xl bg-brand-soft border border-slate-200/80 flex items-center justify-center shrink-0 p-1">
@@ -367,11 +346,9 @@
         </div>
       </header>
 
-      <!-- Dynamic Page Container -->
       <main id="main-content" class="flex-1 p-4 sm:p-6 max-w-6xl w-full mx-auto animate-fade-in"></main>
     </div>
 
-    <!-- Bottom Navigation (Mobile) -->
     <nav id="mobile-nav" class="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur-md border-t border-slate-200/80 px-2 py-1.5 flex items-center justify-around shadow-soft"></nav>
   </div>
 
@@ -387,11 +364,9 @@
           <i class="fa-solid fa-xmark"></i>
         </button>
       </div>
-
       <div class="flex-1 overflow-auto bg-slate-100 p-3 sm:p-6">
         <div id="print-preview-container" class="bg-white shadow-card rounded-lg overflow-hidden mx-auto max-w-[760px]"></div>
       </div>
-
       <div class="px-4 sm:px-6 py-3.5 border-t border-slate-100 bg-white flex flex-col sm:flex-row items-stretch sm:items-center justify-end gap-2">
         <button onclick="closePrintModal()" class="px-4 py-2.5 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50 text-xs sm:text-sm font-bold">
           Tutup
@@ -519,24 +494,10 @@
 
   <script>
     // =========================================================================
-    // KONFIGURASI APLIKASI
-    // UBAH IS_PREVIEW KE false JIKA SUDAH DI-DEPLOY DAN DI-HUBUNGKAN KE GAS BACKEND
+    // KONFIGURASI KONEKSI GITHUB PAGES -> GOOGLE APPS SCRIPT (FULL SPREADSHEET)
+    // Tempelkan Web App URL (berakhiran /exec) dari Google Apps Script Anda di bawah ini
     // =========================================================================
-    const IS_PREVIEW = false;
-    const GAS_API_URL = 'https://script.google.com/macros/s/AKfycbzgV0A-LbXoTUdDFGe0yotjKWxeDpZs2ePeqiIBIfgunXRhtlPJNtG0_zGQYBBA1rrapw/exec';
-
-    /**
-     * Helper untuk memanggil backend Google Apps Script (Code.gs) via doPost.
-     * Digunakan otomatis saat aplikasi di-hosting di GitHub Pages (IS_PREVIEW = false).
-     */
-    async function callBackend(action, payload = {}) {
-      const res = await fetch(GAS_API_URL, {
-        method: 'POST',
-        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: JSON.stringify({ action, ...payload })
-      });
-      return await res.json();
-    }
+    const GAS_API_URL = 'https://script.google.com/macros/s/AKfycbw2L6sZEvKo2viMIpNfTPyFixfxrWTbMR-82dhb7_mdttbuR2YhoeYXJLL7hth8AICD6w/exec';
 
     const KOP_IMAGE_URL = 'https://i.imghippo.com/files/PDY1468uNE.png';
     const TTD_CAP_IMAGE_URL = 'https://i.imghippo.com/files/WVRR7432Pto.png';
@@ -544,7 +505,7 @@
     const KEPSEK_NIP = '197910162006042006';
 
     // =========================================================================
-    // STATE & DATA DUMMY (MODE PREVIEW)
+    // STATE APLIKASI
     // =========================================================================
     let currentUser = null;
     let currentPage = 'dashboard';
@@ -555,89 +516,57 @@
     let deferredPrompt = null;
 
     let appState = {
-      users: [
-        { id_user: 'USR-001', username: 'admin', password: '50102335', nama_lengkap: 'Administrator SIPANDA', nip: '-', jabatan: 'Administrator Sistem', role: 'Admin' },
-        { id_user: 'USR-002', username: '198804122015032001', password: '50102335', nama_lengkap: 'Ni Luh Putu Sari, S.E', nip: '198804122015032001', jabatan: 'Pengadministrasi Umum', role: 'TU' },
-        { id_user: 'USR-003', username: '197910162006042006', password: '50102335', nama_lengkap: 'Ni Kadek Yadnyani, S.Pd', nip: '197910162006042006', jabatan: 'Kepala Sekolah, IV/b', role: 'Kepala Sekolah' },
-        { id_user: 'USR-004', username: '198606022010011020', password: '50102335', nama_lengkap: 'I Wayan Andhi Asmara Hadi, ST', nip: '198606022010011020', jabatan: 'Guru Ahli Madya, IV/a', role: 'Guru' },
-        { id_user: 'USR-005', username: '199002152019031008', password: '50102335', nama_lengkap: 'I Made Surya Dharma, S.Pd', nip: '199002152019031008', jabatan: 'Guru Ahli Pertama, III/b', role: 'Guru' },
-        { id_user: 'USR-006', username: '199208212020122011', password: '50102335', nama_lengkap: 'Ni Ketut Ayu Lestari, S.Pd', nip: '199208212020122011', jabatan: 'Guru Ahli Pertama, III/a', role: 'Guru' }
-      ],
-      surat: [
-        {
-          id_surat: 'SRT-001',
-          no_urut: 1,
-          kode_surat: '800',
-          nomor_surat: '800/001/SMPN1.D/2026',
-          jenis_peruntukan: 'Guru/Sekolah',
-          id_guru_list: ['USR-004'],
-          nama_guru_list: 'I Wayan Andhi Asmara Hadi, ST',
-          tgl_mulai: '2026-12-20',
-          tgl_selesai: '2026-12-21',
-          keterangan: 'Mengikuti Workshop Kurikulum Merdeka Tingkat Kabupaten Klungkung',
-          tempat_tugas: 'Aula Dinas Pendidikan Kabupaten Klungkung',
-          tgl_terbit: '2026-12-18',
-          include_panitia: true,
-          created_by: 'tu'
-        },
-        {
-          id_surat: 'SRT-002',
-          no_urut: 2,
-          kode_surat: '421',
-          nomor_surat: '421/002/SMPN1.D/2026',
-          jenis_peruntukan: 'Untuk Siswa',
-          id_guru_list: ['USR-004', 'USR-005'],
-          nama_guru_list: 'I Wayan Andhi Asmara Hadi, ST, I Made Surya Dharma, S.Pd',
-          tgl_mulai: '2026-12-28',
-          tgl_selesai: '2026-12-28',
-          keterangan: 'Mendampingi Siswa dalam Lomba Cerdas Cermat Tingkat Provinsi',
-          tempat_tugas: 'Gor Lila Bhuana Denpasar',
-          tgl_terbit: '2026-12-24',
-          include_panitia: false,
-          created_by: 'admin'
-        }
-      ]
+      users: [],
+      surat: []
     };
+
+    // =========================================================================
+    // API HELPER (BEBAS CORS PREFLIGHT UNTUK GOOGLE APPS SCRIPT)
+    // =========================================================================
+    async function apiCall(payload) {
+      if (!GAS_API_URL || GAS_API_URL.includes('GANTI_DENGAN_ID_DEPLOY_ANDA')) {
+        throw new Error('URL Google Apps Script (GAS_API_URL) belum diisi di index.html!');
+      }
+      const res = await fetch(GAS_API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(payload)
+      });
+      if (!res.ok) {
+        throw new Error('Server merespons status HTTP ' + res.status);
+      }
+      return await res.json();
+    }
+
+    async function syncFromServer() {
+      const res = await apiCall({ action: 'getData' });
+      if (res && res.success) {
+        appState.users = Array.isArray(res.users) ? res.users : [];
+        appState.surat = Array.isArray(res.surat) ? res.surat : [];
+      } else {
+        throw new Error((res && res.message) || 'Gagal memuat data dari Google Spreadsheet');
+      }
+    }
 
     // =========================================================================
     // INIT & PWA
     // =========================================================================
-    function persistState() {
-      if (!IS_PREVIEW) return;
-      try {
-        localStorage.setItem('sipanda_state_v1', JSON.stringify(appState));
-      } catch (e) {}
-    }
-
-    function loadPersistedState() {
-      if (!IS_PREVIEW) return;
-      try {
-        const raw = localStorage.getItem('sipanda_state_v1');
-        if (raw) {
-          const parsed = JSON.parse(raw);
-          if (parsed && Array.isArray(parsed.users) && parsed.users.length > 0) {
-            appState.users = parsed.users;
-          }
-          if (parsed && Array.isArray(parsed.surat)) {
-            appState.surat = parsed.surat;
-          }
-        }
-      } catch (e) {}
-    }
-
-    window.addEventListener('DOMContentLoaded', () => {
+    window.addEventListener('DOMContentLoaded', async () => {
       initPWA();
-      loadPersistedState();
       const saved = sessionStorage.getItem('sipanda_user');
       if (saved) {
         try {
           currentUser = JSON.parse(saved);
-          // Sinkronkan dengan data terbaru di appState.users
+          await syncFromServer();
           const latest = appState.users.find(u => u.id_user === currentUser.id_user);
-          if (latest) currentUser = latest;
+          if (latest) {
+            currentUser = latest;
+            sessionStorage.setItem('sipanda_user', JSON.stringify(latest));
+          }
           enterApp();
         } catch (e) {
           sessionStorage.removeItem('sipanda_user');
+          showToast('Gagal sinkronisasi awal: ' + e.message, 'error');
         }
       }
     });
@@ -649,9 +578,9 @@
         start_url: '.',
         display: 'standalone',
         background_color: '#F4F7FC',
-        theme_color: '#2563EB',
+        theme_color: '#5A76A8',
         icons: [{
-          src: 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="28" fill="#2563EB"/><path d="M28 42h72v44H28z" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><path d="M28 42l36 26 36-26" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round"/></svg>'),
+          src: 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><rect width="128" height="128" rx="28" fill="#5A76A8"/><path d="M28 42h72v44H28z" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><path d="M28 42l36 26 36-26" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round"/></svg>'),
           sizes: '128x128',
           type: 'image/svg+xml'
         }]
@@ -722,7 +651,7 @@
       el.className = `pointer-events-auto px-4 py-3 rounded-xl shadow-lg flex items-center gap-2.5 text-xs font-semibold animate-fade-in ${colors[type] || colors.info}`;
       el.innerHTML = `<i class="fa-solid ${icons[type] || icons.info}"></i><span>${escapeHtml(msg)}</span>`;
       container.appendChild(el);
-      setTimeout(() => el.remove(), 3200);
+      setTimeout(() => el.remove(), 3500);
     }
 
     function getAssignableUsers() {
@@ -737,14 +666,20 @@
       return [...appState.surat];
     }
 
+    // Penomoran otomatis dengan RESET setiap tanggal 1 Januari tiap tahun
     function generateNextNomorSurat(kode, tglTerbit) {
       const targetDate = tglTerbit || getTodayISO();
       const year = targetDate.substring(0, 4);
-      const sameYear = appState.surat.filter(s =>
-        (s.tgl_terbit || '').startsWith(year) || (s.nomor_surat || '').endsWith('/' + year)
-      );
 
-      // Cek apakah tanggal yang dipilih sudah lewat dibandingkan surat terbaru di tahun yang sama
+      const sameYear = appState.surat.filter(s => {
+        const dYear = (s.tgl_terbit || '').substring(0, 4);
+        return dYear === year || String(s.nomor_surat || '').endsWith('/' + year);
+      });
+
+      if (sameYear.length === 0) {
+        return { no_urut: 1, nomor_surat: `${kode}/001/SMPN1.D/${year}` };
+      }
+
       const latestDate = sameYear.reduce((max, s) => {
         const d = s.tgl_terbit || '';
         return d > max ? d : max;
@@ -753,11 +688,7 @@
       const isBackdate = Boolean(latestDate && targetDate < latestDate);
 
       if (isBackdate) {
-        // 1. Cari surat yang tanggal terbitnya sama dengan targetDate
-        const onTargetDate = sameYear.filter(s => (s.tgl_terbit || '') === targetDate);
-        let candidates = onTargetDate;
-
-        // 2. Jika belum ada surat di targetDate, cari tanggal terdekat SEBELUM targetDate
+        let candidates = sameYear.filter(s => (s.tgl_terbit || '') === targetDate);
         if (candidates.length === 0) {
           const beforeDates = sameYear
             .filter(s => (s.tgl_terbit || '') && (s.tgl_terbit || '') < targetDate)
@@ -769,15 +700,12 @@
         }
 
         if (candidates.length > 0) {
-          // Ambil nomor urut terbesar dari tanggal acuan tersebut
           let baseUrut = 0;
           candidates.forEach(s => {
             const u = parseInt(s.no_urut, 10) || 0;
             if (u > baseUrut) baseUrut = u;
           });
-
           const padded = String(baseUrut).padStart(3, '0');
-          // Cari akhiran huruf (.a, .b, .c, ...) yang sudah dipakai pada nomor urut dasar tersebut
           const usedSuffixes = sameYear
             .filter(s => parseInt(s.no_urut, 10) === baseUrut)
             .map(s => {
@@ -791,7 +719,6 @@
             nextCharCode++;
           }
           const suffix = String.fromCharCode(nextCharCode);
-
           return {
             no_urut: baseUrut,
             nomor_surat: `${kode}/${padded}.${suffix}/SMPN1.D/${year}`
@@ -799,7 +726,6 @@
         }
       }
 
-      // Penomoran otomatis normal (tanggal terbaru / hari ini / lebih baru)
       let maxUrut = 0;
       sameYear.forEach(s => {
         const u = parseInt(s.no_urut, 10) || 0;
@@ -816,11 +742,6 @@
     // =========================================================================
     // LOGIN / LOGOUT
     // =========================================================================
-    function quickFillLogin(u) {
-      document.getElementById('login-username').value = u;
-      document.getElementById('login-password').value = '50102335';
-    }
-
     function togglePasswordVisibility() {
       const input = document.getElementById('login-password');
       const icon = document.getElementById('login-eye-icon');
@@ -833,44 +754,28 @@
       }
     }
 
-    function handleLogin(e) {
+    async function handleLogin(e) {
       e.preventDefault();
       const username = document.getElementById('login-username').value.trim();
       const password = document.getElementById('login-password').value.trim();
+      const btn = document.getElementById('btn-login');
+      btn.disabled = true;
 
-      if (IS_PREVIEW) {
-        const user = appState.users.find(u =>
-          (String(u.username || '').trim().toLowerCase() === username.toLowerCase() ||
-           (u.nip && String(u.nip).trim() === username)) &&
-          String(u.password || '').trim() === password
-        );
-        if (!user) {
-          showToast('Username/NIP atau password salah!', 'error');
-          return;
+      try {
+        const res = await apiCall({ action: 'login', username, password });
+        if (res && res.success) {
+          currentUser = res.user;
+          sessionStorage.setItem('sipanda_user', JSON.stringify(res.user));
+          await syncFromServer();
+          showToast(`Selamat datang, ${res.user.nama_lengkap}`, 'success');
+          enterApp();
+        } else {
+          showToast((res && res.message) || 'Login gagal!', 'error');
         }
-        currentUser = user;
-        sessionStorage.setItem('sipanda_user', JSON.stringify(user));
-        showToast(`Selamat datang, ${user.nama_lengkap}`, 'success');
-        enterApp();
-      } else {
-        const btn = document.getElementById('btn-login');
-        btn.disabled = true;
-        google.script.run
-          .withSuccessHandler(res => {
-            btn.disabled = false;
-            if (res && res.success) {
-              currentUser = res.user;
-              sessionStorage.setItem('sipanda_user', JSON.stringify(res.user));
-              enterApp();
-            } else {
-              showToast((res && res.message) || 'Login gagal!', 'error');
-            }
-          })
-          .withFailureHandler(err => {
-            btn.disabled = false;
-            showToast('Koneksi server gagal: ' + err.message, 'error');
-          })
-          .loginUser(username, password);
+      } catch (err) {
+        showToast('Koneksi server gagal: ' + err.message, 'error');
+      } finally {
+        btn.disabled = false;
       }
     }
 
@@ -941,7 +846,7 @@
 
       const titles = {
         dashboard: ['Dashboard', `Selamat datang, ${currentUser.nama_lengkap}`],
-        buat: [editingSuratId ? 'Edit Surat Tugas' : 'Buat Surat Tugas', 'Formulir penugasan & penomoran otomatis'],
+        buat: [editingSuratId ? 'Edit Surat Tugas' : 'Buat Surat Tugas', 'Formulir penugasan & penomoran otomatis (reset tiap 1 Januari)'],
         arsip: ['Arsip Surat Tugas', currentUser.role === 'Guru' ? 'Daftar surat tugas untuk Anda' : 'Seluruh arsip surat tugas sekolah'],
         users: ['Kelola User', 'Manajemen akun Admin, TU, Kepala Sekolah & Guru'],
         profil: ['Profil Saya', 'Informasi akun dan ubah password']
@@ -1017,7 +922,7 @@
       `;
     }
 
-    function handleChangePassword(e) {
+    async function handleChangePassword(e) {
       e.preventDefault();
       const oldPw = document.getElementById('pw-old').value.trim();
       const newPw = document.getElementById('pw-new').value.trim();
@@ -1027,30 +932,23 @@
         showToast('Konfirmasi password baru tidak cocok!', 'error');
         return;
       }
-      if (IS_PREVIEW) {
-        const idx = appState.users.findIndex(u => u.id_user === currentUser.id_user);
-        if (idx === -1 || appState.users[idx].password !== oldPw) {
-          showToast('Password lama salah!', 'error');
-          return;
+      try {
+        const res = await apiCall({
+          action: 'changePassword',
+          id_user: currentUser.id_user,
+          oldPassword: oldPw,
+          newPassword: newPw
+        });
+        if (res && res.success) {
+          currentUser.password = newPw;
+          sessionStorage.setItem('sipanda_user', JSON.stringify(currentUser));
+          showToast('Password berhasil diperbarui!', 'success');
+          e.target.reset();
+        } else {
+          showToast((res && res.message) || 'Gagal mengubah password!', 'error');
         }
-        appState.users[idx].password = newPw;
-        currentUser.password = newPw;
-        sessionStorage.setItem('sipanda_user', JSON.stringify(currentUser));
-        persistState();
-        showToast('Password berhasil diperbarui!', 'success');
-        e.target.reset();
-      } else {
-        google.script.run
-          .withSuccessHandler(res => {
-            if (res && res.success) {
-              showToast('Password berhasil diperbarui!', 'success');
-              e.target.reset();
-            } else {
-              showToast((res && res.message) || 'Gagal mengubah password!', 'error');
-            }
-          })
-          .withFailureHandler(err => showToast('Error: ' + err.message, 'error'))
-          .changeUserPassword(currentUser.id_user, oldPw, newPw);
+      } catch (err) {
+        showToast('Error: ' + err.message, 'error');
       }
     }
 
@@ -1067,8 +965,7 @@
 
       document.getElementById('main-content').innerHTML = `
         <div class="space-y-5 animate-fade-in">
-          <!-- Hero Banner -->
-          <div class="hero-light dot-pattern rounded-3xl p-6 sm:p-8 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="hero-light rounded-3xl p-6 sm:p-8 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div class="relative z-10">
               <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 border border-white/25 text-[11px] font-bold mb-3">
                 <i class="fa-solid fa-sparkles text-amber-300"></i>
@@ -1088,7 +985,6 @@
             </div>
           </div>
 
-          <!-- Stats Cards -->
           <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
             <div class="glass-card rounded-2xl p-4 sm:p-5 flex items-center gap-3.5">
               <div class="w-11 h-11 rounded-xl bg-blue-50 text-brand flex items-center justify-center shrink-0">
@@ -1128,7 +1024,6 @@
             </div>
           </div>
 
-          <!-- Surat Terbaru -->
           <div class="glass-card rounded-3xl overflow-hidden">
             <div class="px-5 py-4 border-b border-slate-100 flex items-center justify-between">
               <h4 class="text-sm font-extrabold text-slate-900">Surat Tugas Terbaru</h4>
@@ -1183,7 +1078,7 @@
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-100">
             <div>
               <h3 class="text-base sm:text-lg font-extrabold text-slate-900">${existing ? 'Edit Surat Tugas' : 'Formulir Surat Tugas Baru'}</h3>
-              <p class="text-xs text-slate-500">Nomor surat otomatis berdasarkan kode peruntukan &amp; tahun terbit.</p>
+              <p class="text-xs text-slate-500">Nomor surat otomatis &amp; reset ke 001 setiap tanggal 1 Januari.</p>
             </div>
             <div class="bg-blue-50 border border-blue-100 rounded-2xl px-4 py-2 text-right">
               <p class="text-[10px] font-bold text-brand uppercase">Preview Nomor Surat</p>
@@ -1206,7 +1101,6 @@
             </div>
           </div>
 
-          <!-- Dropdown Multi-Pilih Guru & TU -->
           <div class="relative">
             <label class="block text-xs font-bold text-slate-700 mb-1.5">Pilih Guru / TU yang Ditugaskan (bisa 1 atau lebih)</label>
             <div id="selected-guru-chips" class="flex flex-wrap gap-1.5 mb-2"></div>
@@ -1248,7 +1142,6 @@
               class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white text-sm">
           </div>
 
-          <!-- Opsi Tanda Tangan Panitia Penyelenggara -->
           <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-4">
             <label class="block text-xs font-bold text-slate-800 mb-2">Tanda Tangan Panitia Penyelenggara (Kolom "Mengetahui" di Kiri)?</label>
             <div class="flex flex-wrap gap-3">
@@ -1265,7 +1158,7 @@
 
           <div class="pt-2 flex flex-wrap items-center justify-end gap-2">
             ${existing ? `<button type="button" onclick="editingSuratId=null; selectedGuruIds=[]; switchPage('arsip')" class="px-4 py-2.5 rounded-xl border border-slate-200 text-slate-600 text-xs sm:text-sm font-bold hover:bg-slate-50">Batal Edit</button>` : ''}
-            <button type="submit" class="px-6 py-2.5 rounded-xl bg-brand hover:bg-brand-dark text-white text-xs sm:text-sm font-bold shadow-glow flex items-center gap-2">
+            <button type="submit" id="btn-save-surat" class="px-6 py-2.5 rounded-xl bg-brand hover:bg-brand-dark text-white text-xs sm:text-sm font-bold shadow-glow flex items-center gap-2 disabled:opacity-60">
               <i class="fa-solid fa-floppy-disk"></i>
               <span>${existing ? 'Simpan Perubahan' : 'Terbitkan Surat Tugas'}</span>
             </button>
@@ -1356,7 +1249,7 @@
       }).join('');
     }
 
-    function handleSaveSurat(e) {
+    async function handleSaveSurat(e) {
       e.preventDefault();
       if (selectedGuruIds.length === 0) {
         showToast('Pilih minimal 1 Guru / TU terlebih dahulu!', 'warning');
@@ -1375,49 +1268,43 @@
         .filter(Boolean)
         .join(', ');
 
-      if (editingSuratId) {
-        const idx = appState.surat.findIndex(s => s.id_surat === editingSuratId);
-        if (idx > -1) {
-          appState.surat[idx] = {
-            ...appState.surat[idx],
-            kode_surat: kode,
-            jenis_peruntukan: kode === '800' ? 'Guru/Sekolah' : 'Untuk Siswa',
-            id_guru_list: [...selectedGuruIds],
-            nama_guru_list: namaList,
-            tgl_mulai: tglMulai,
-            tgl_selesai: tglSelesai,
-            keterangan,
-            tempat_tugas: tempat,
-            tgl_terbit: tglTerbit,
-            include_panitia: includePanitia
-          };
-        }
-        showToast('Surat tugas berhasil diperbarui!', 'success');
-      } else {
-        const gen = generateNextNomorSurat(kode, tglTerbit);
-        appState.surat.unshift({
-          id_surat: 'SRT-' + Date.now(),
-          no_urut: gen.no_urut,
-          kode_surat: kode,
-          nomor_surat: gen.nomor_surat,
-          jenis_peruntukan: kode === '800' ? 'Guru/Sekolah' : 'Untuk Siswa',
-          id_guru_list: [...selectedGuruIds],
-          nama_guru_list: namaList,
-          tgl_mulai: tglMulai,
-          tgl_selesai: tglSelesai,
-          keterangan,
-          tempat_tugas: tempat,
-          tgl_terbit: tglTerbit,
-          include_panitia: includePanitia,
-          created_by: currentUser.username
-        });
-        showToast(`Surat ${gen.nomor_surat} berhasil dibuat!`, 'success');
-      }
+      const existing = editingSuratId ? appState.surat.find(s => s.id_surat === editingSuratId) : null;
+      const payloadSurat = {
+        id_surat: editingSuratId || '',
+        no_urut: existing ? existing.no_urut : 0,
+        kode_surat: kode,
+        nomor_surat: existing ? existing.nomor_surat : '',
+        jenis_peruntukan: kode === '800' ? 'Guru/Sekolah' : 'Untuk Siswa',
+        id_guru_list: [...selectedGuruIds],
+        nama_guru_list: namaList,
+        tgl_mulai: tglMulai,
+        tgl_selesai: tglSelesai,
+        keterangan,
+        tempat_tugas: tempat,
+        tgl_terbit: tglTerbit,
+        include_panitia: includePanitia,
+        created_by: existing ? existing.created_by : currentUser.username
+      };
 
-      editingSuratId = null;
-      selectedGuruIds = [];
-      persistState();
-      switchPage('arsip');
+      const btn = document.getElementById('btn-save-surat');
+      if (btn) btn.disabled = true;
+
+      try {
+        const res = await apiCall({ action: 'saveSurat', surat: payloadSurat });
+        if (res && res.success) {
+          await syncFromServer();
+          showToast(editingSuratId ? 'Surat tugas berhasil diperbarui!' : `Surat ${res.nomor_surat} berhasil dibuat!`, 'success');
+          editingSuratId = null;
+          selectedGuruIds = [];
+          switchPage('arsip');
+        } else {
+          showToast((res && res.message) || 'Gagal menyimpan surat!', 'error');
+        }
+      } catch (err) {
+        showToast('Error: ' + err.message, 'error');
+      } finally {
+        if (btn) btn.disabled = false;
+      }
     }
 
     // =========================================================================
@@ -1430,7 +1317,6 @@
 
       document.getElementById('main-content').innerHTML = `
         <div class="space-y-4 animate-fade-in">
-          <!-- Filter Bar -->
           <div class="glass-card rounded-3xl p-4 sm:p-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-2.5">
             <div class="lg:col-span-2 relative">
               <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
@@ -1462,7 +1348,6 @@
             </button>
           </div>
 
-          <!-- Table Card -->
           <div class="glass-card rounded-3xl overflow-hidden">
             <div class="overflow-x-auto">
               <table class="w-full text-left text-xs sm:text-sm">
@@ -1559,15 +1444,23 @@
       switchPage('buat');
     }
 
-    function deleteSurat(id) {
+    async function deleteSurat(id) {
       if (!currentUser || currentUser.role !== 'Admin') {
         showToast('Hanya Admin yang dapat menghapus surat tugas!', 'warning');
         return;
       }
-      appState.surat = appState.surat.filter(s => s.id_surat !== id);
-      persistState();
-      showToast('Surat tugas dihapus', 'success');
-      applyArsipFilter();
+      try {
+        const res = await apiCall({ action: 'deleteSurat', id_surat: id, actorRole: currentUser.role });
+        if (res && res.success) {
+          await syncFromServer();
+          showToast('Surat tugas dihapus', 'success');
+          applyArsipFilter();
+        } else {
+          showToast((res && res.message) || 'Gagal menghapus surat!', 'error');
+        }
+      } catch (err) {
+        showToast('Error: ' + err.message, 'error');
+      }
     }
 
     // =========================================================================
@@ -1605,7 +1498,6 @@
 
       return `
         <div class="surat-paper">
-          <!-- KOP SURAT -->
           <div style="margin-bottom:16px; border-bottom:2px solid #000; padding-bottom:6px;">
             <img src="${KOP_IMAGE_URL}" alt="Kop SMP Negeri 1 Dawan" loading="eager" decoding="sync" referrerpolicy="no-referrer"
               style="width:100%; height:auto; display:block;"
@@ -1619,7 +1511,6 @@
             </div>
           </div>
 
-          <!-- JUDUL -->
           <div style="text-align:center; margin-bottom:20px;">
             <div style="font-size:16px; font-weight:bold; text-decoration:underline;">SURAT TUGAS</div>
             <div style="font-size:13px; margin-top:2px;">Nomor : ${escapeHtml(s.nomor_surat)}</div>
@@ -1629,7 +1520,6 @@
             Yang Bertanda Tangan dibawah ini Kepala SMP Negeri 1 Dawan, dengan ini menugaskan kepada :
           </p>
 
-          <!-- TABEL GURU / TU -->
           <table style="width:100%; border-collapse:collapse; margin-bottom:16px; font-size:12.5px;">
             <thead>
               <tr style="background:#f3f4f6;">
@@ -1650,7 +1540,6 @@
             Demikian surat tugas ini dikeluarkan agar dapat dilaksanakan sebagaimana mestinya.
           </p>
 
-          <!-- TANDA TANGAN SEJAJAR -->
           <table style="width:100%; border-collapse:collapse; font-size:13px; margin-top:12px;">
             <tr>
               ${leftCol}
@@ -1796,12 +1685,13 @@
       document.getElementById('user-modal').classList.add('hidden');
     }
 
-    function handleSaveUser(e) {
+    async function handleSaveUser(e) {
       e.preventDefault();
       const id = document.getElementById('user-id').value;
       const nipVal = document.getElementById('user-nip').value.trim();
       const rawUsername = document.getElementById('user-username').value.trim();
       const payload = {
+        id_user: id || '',
         username: rawUsername || nipVal,
         password: document.getElementById('user-password').value.trim() || '50102335',
         nama_lengkap: document.getElementById('user-nama').value.trim(),
@@ -1809,28 +1699,38 @@
         role: document.getElementById('user-role').value,
         jabatan: document.getElementById('user-jabatan').value.trim() || '-'
       };
-      if (id) {
-        const idx = appState.users.findIndex(u => u.id_user === id);
-        if (idx > -1) appState.users[idx] = { ...appState.users[idx], ...payload };
-        showToast('User berhasil diperbarui', 'success');
-      } else {
-        appState.users.push({ id_user: 'USR-' + Date.now(), ...payload });
-        showToast('User baru berhasil ditambahkan', 'success');
+      try {
+        const res = await apiCall({ action: 'saveUser', user: payload });
+        if (res && res.success) {
+          await syncFromServer();
+          showToast(id ? 'User berhasil diperbarui' : 'User baru berhasil ditambahkan', 'success');
+          closeUserModal();
+          renderUsers();
+        } else {
+          showToast((res && res.message) || 'Gagal menyimpan user!', 'error');
+        }
+      } catch (err) {
+        showToast('Error: ' + err.message, 'error');
       }
-      persistState();
-      closeUserModal();
-      renderUsers();
     }
 
-    function deleteUser(id) {
+    async function deleteUser(id) {
       if (currentUser && currentUser.id_user === id) {
         showToast('Tidak dapat menghapus akun yang sedang digunakan', 'warning');
         return;
       }
-      appState.users = appState.users.filter(u => u.id_user !== id);
-      persistState();
-      showToast('User berhasil dihapus', 'success');
-      renderUsers();
+      try {
+        const res = await apiCall({ action: 'deleteUser', id_user: id });
+        if (res && res.success) {
+          await syncFromServer();
+          showToast('User berhasil dihapus', 'success');
+          renderUsers();
+        } else {
+          showToast((res && res.message) || 'Gagal menghapus user!', 'error');
+        }
+      } catch (err) {
+        showToast('Error: ' + err.message, 'error');
+      }
     }
 
     function downloadExcelTemplate() {
@@ -1843,8 +1743,6 @@
         { nip: '199403102022032008', nama_lengkap: 'Ni Komang Sari, A.Md', jabatan: 'Staf Tata Usaha', role: 'TU' }
       ];
       const ws = XLSX.utils.json_to_sheet(rows);
-
-      // Paksa kolom NIP (kolom A / index 0) berformat Text ('@') agar tidak berubah menjadi notasi ilmiah
       const range = XLSX.utils.decode_range(ws['!ref']);
       for (let R = range.s.r + 1; R <= range.e.r; R++) {
         const cellAddr = XLSX.utils.encode_cell({ r: R, c: 0 });
@@ -1855,7 +1753,6 @@
         }
       }
       ws['!cols'] = [{ wch: 24 }, { wch: 30 }, { wch: 28 }, { wch: 16 }];
-
       const wb = XLSX.utils.book_new();
       XLSX.utils.book_append_sheet(wb, ws, 'TemplateUsers');
       XLSX.writeFile(wb, 'Template_Upload_User_SIPANDA.xlsx');
@@ -1927,24 +1824,22 @@
       reader.readAsArrayBuffer(file);
     }
 
-    function confirmSaveBulkUsers() {
+    async function confirmSaveBulkUsers() {
       const toSave = bulkParsedUsers.filter(x => x.valid);
       if (toSave.length === 0) return;
-      toSave.forEach((u, idx) => {
-        appState.users.push({
-          id_user: 'USR-' + Date.now() + '-' + idx,
-          username: u.username,
-          password: u.password,
-          nama_lengkap: u.nama_lengkap,
-          nip: u.nip,
-          jabatan: u.jabatan,
-          role: u.role
-        });
-      });
-      persistState();
-      showToast(`${toSave.length} user berhasil ditambahkan!`, 'success');
-      closeBulkModal();
-      renderUsers();
+      try {
+        const res = await apiCall({ action: 'saveUsersBulk', users: toSave });
+        if (res && res.success) {
+          await syncFromServer();
+          showToast(`${res.added || toSave.length} user berhasil ditambahkan!`, 'success');
+          closeBulkModal();
+          renderUsers();
+        } else {
+          showToast((res && res.message) || 'Gagal upload bulk user!', 'error');
+        }
+      } catch (err) {
+        showToast('Error: ' + err.message, 'error');
+      }
     }
   </script>
 </body>
