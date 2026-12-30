@@ -522,7 +522,21 @@
     // KONFIGURASI APLIKASI
     // UBAH IS_PREVIEW KE false JIKA SUDAH DI-DEPLOY DAN DI-HUBUNGKAN KE GAS BACKEND
     // =========================================================================
-    const IS_PREVIEW = true;
+    const IS_PREVIEW = false;
+    const GAS_API_URL = 'https://script.google.com/macros/s/AKfycbzgV0A-LbXoTUdDFGe0yotjKWxeDpZs2ePeqiIBIfgunXRhtlPJNtG0_zGQYBBA1rrapw/exec';
+
+    /**
+     * Helper untuk memanggil backend Google Apps Script (Code.gs) via doPost.
+     * Digunakan otomatis saat aplikasi di-hosting di GitHub Pages (IS_PREVIEW = false).
+     */
+    async function callBackend(action, payload = {}) {
+      const res = await fetch(GAS_API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({ action, ...payload })
+      });
+      return await res.json();
+    }
 
     const KOP_IMAGE_URL = 'https://i.imghippo.com/files/PDY1468uNE.png';
     const TTD_CAP_IMAGE_URL = 'https://i.imghippo.com/files/WVRR7432Pto.png';
