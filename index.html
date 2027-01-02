@@ -728,11 +728,11 @@
     }
 
     function generateNextNomorSurat(kode, tglTerbit) {
-      const targetDate = tglTerbit || getTodayISO();
+      const targetDate = String(tglTerbit || getTodayISO()).trim();
       const year = targetDate.substring(0, 4);
 
       const sameYear = appState.surat.filter(s => {
-        const dYear = (s.tgl_terbit || '').substring(0, 4);
+        const dYear = String(s.tgl_terbit || '').substring(0, 4);
         return dYear === year || String(s.nomor_surat || '').endsWith('/' + year);
       });
 
@@ -741,21 +741,27 @@
       }
 
       const latestDate = sameYear.reduce((max, s) => {
-        const d = s.tgl_terbit || '';
+        const d = String(s.tgl_terbit || '').trim();
         return d > max ? d : max;
       }, '');
 
+      // Backdate jika tanggal terbit lebih kecil dari tanggal surat terbaru yang sudah ada di tahun yang sama
       const isBackdate = Boolean(latestDate && targetDate < latestDate);
 
       if (isBackdate) {
-        let candidates = sameYear.filter(s => (s.tgl_terbit || '') === targetDate);
+        // 1. Cari surat di hari yang sama
+        let candidates = sameYear.filter(s => String(s.tgl_terbit || '').trim() === targetDate);
+        // 2. Jika belum ada, cari di tanggal terdekat sebelumnya
         if (candidates.length === 0) {
           const beforeDates = sameYear
-            .filter(s => (s.tgl_terbit || '') && (s.tgl_terbit || '') < targetDate)
-            .sort((a, b) => (b.tgl_terbit || '').localeCompare(a.tgl_terbit || ''));
+            .filter(s => {
+              const d = String(s.tgl_terbit || '').trim();
+              return d && d < targetDate;
+            })
+            .sort((a, b) => String(b.tgl_terbit || '').localeCompare(String(a.tgl_terbit || '')));
           if (beforeDates.length > 0) {
-            const nearestDate = beforeDates[0].tgl_terbit;
-            candidates = beforeDates.filter(s => s.tgl_terbit === nearestDate);
+            const nearestDate = String(beforeDates[0].tgl_terbit).trim();
+            candidates = beforeDates.filter(s => String(s.tgl_terbit || '').trim() === nearestDate);
           }
         }
 
@@ -766,15 +772,16 @@
             if (u > baseUrut) baseUrut = u;
           });
           const padded = String(baseUrut).padStart(3, '0');
+          // Kumpulkan seluruh suffix huruf (a, b, c, ...) yang sudah dipakai untuk baseUrut di tahun ini
           const usedSuffixes = sameYear
-            .filter(s => parseInt(s.no_urut, 10) === baseUrut)
+            .filter(s => (parseInt(s.no_urut, 10) || 0) === baseUrut)
             .map(s => {
               const m = String(s.nomor_surat || '').match(/\/(\d+)(?:\.([a-z]+))?\//i);
               return m && m[2] ? m[2].toLowerCase() : null;
             })
             .filter(Boolean);
 
-          let nextCharCode = 97;
+          let nextCharCode = 97; // 'a'
           while (usedSuffixes.includes(String.fromCharCode(nextCharCode))) {
             nextCharCode++;
           }
@@ -786,6 +793,7 @@
         }
       }
 
+      // Tanggal hari ini atau lebih baru dari surat terakhir -> lanjutkan nomor urut normal
       let maxUrut = 0;
       sameYear.forEach(s => {
         const u = parseInt(s.no_urut, 10) || 0;
